@@ -261,5 +261,14 @@ export const products: Produto[] = [
     notas: "",
     imagem: "https://cdnpt2.primor.eu/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/6/X/6XS02947_1_0e64.jpg",
     link: "https://pt.primor.eu/pt_pt/nuxe-huile-prodigieuse-ou-oleo-hidratante-106571.html?&utm_source=google&utm_medium=cpc&utm_campaign=pt-i-p-all-feed-nuevo&utm_term=&utm_content=&utm_id=18736130533&gad_source=1&gad_campaignid=18736132267&gbraid=0AAAAACzh5V-Fqr3LGwZDNdExsT1owHFdd&gclid=CjwKCAiAzp_YBhAJEiwASf8kHf0eRJ1K9m7iXdyBOaomJD_Qhe5wc7wnszXZV5Z029kJkg7LxSv8lhoCW8kQAvD_BwE#854=66330",
+  },
+  {
+    id: 28,
+    nome: "Os Casos de Agatha Christie - 100 Enigmas e um Mistério por Resolver",
+    categoria: "Livros",
+    preço: "15.99€",
+    notas: "",
+    imagem: "https://img.wook.pt/images/os-casos-de-agatha-christie-100-enigmas-e-um-misterio-por-resolver-agatha-christie/MXwzMzc5OTcyM3wzMzMzNDI4NXwxNzg5NDgyOTc5MDAwfHdlYnB8NDI=/550x",
+    link: "https://www.wook.pt/livro/os-casos-de-agatha-christie-100-enigmas-e-um-misterio-por-resolver-agatha-christie/33799723?gad_source=1&gad_campaignid=18862682567&gbraid=0AAAAAD3Qs46VRnOCobHbTaoGhtEIwZAbC&gclid=CjwKCAiAzp_YBhAJEiwASf8kHfpFkzZAkfWJMcR4zM7pdNHEaECUuVMeSl1BVjcYXJE30sNY4xuNuhoCMUcQAvD_BwE"
   }
 ];
