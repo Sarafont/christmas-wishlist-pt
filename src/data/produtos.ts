@@ -243,5 +243,23 @@ export const products: Produto[] = [
     notas: "Na cor Beringela Seca, tamanho M",
     imagem: "https://www.tramasmas.com/cdn/shop/files/9956-532-S1.jpg?v=1788955660&width=2200",
     link: "https://www.tramasmas.com/pt-pt/products/9956-pijama-largo-camis-visco-punto-mujer-solid-berenjena-seco-532"
+  },
+  {
+    id: 26,
+    nome:"Tudo o que fomos juntos - Alice Kellen",
+    categoria: "Livros",
+    preço: "18,90 € ",
+    notas: "",
+    imagem: "https://img.wook.pt/images/tudo-o-que-somos-juntos-alice-kellen/MXwyNTM1NjY0NnwyMTU4MzMyNXwxNzc4MjI3NjY1MDAwfHdlYnB8NDI=/550x",
+    link: "https://www.wook.pt/livro/tudo-o-que-somos-juntos-alice-kellen/25356646?srsltid=AYCX9vK6KYKo-uKYqetee2GpAWMJdFtQXFft0vFOokGoZsTpgTciCvvz"
+  },
+  {
+    id: 27,
+    nome: "Nuxe óleo iluminador de corpo e rosto",
+    categoria: "Variados",
+    preço: "16.00€ (primor)",
+    notas: "",
+    imagem: "https://cdnpt2.primor.eu/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/6/X/6XS02947_1_0e64.jpg",
+    link: "https://pt.primor.eu/pt_pt/nuxe-huile-prodigieuse-ou-oleo-hidratante-106571.html?&utm_source=google&utm_medium=cpc&utm_campaign=pt-i-p-all-feed-nuevo&utm_term=&utm_content=&utm_id=18736130533&gad_source=1&gad_campaignid=18736132267&gbraid=0AAAAACzh5V-Fqr3LGwZDNdExsT1owHFdd&gclid=CjwKCAiAzp_YBhAJEiwASf8kHf0eRJ1K9m7iXdyBOaomJD_Qhe5wc7wnszXZV5Z029kJkg7LxSv8lhoCW8kQAvD_BwE#854=66330",
   }
 ];
